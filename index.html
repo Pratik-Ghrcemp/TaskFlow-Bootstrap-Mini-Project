@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow - Bootstrap Mini Project by Pratik Shelar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <span class="brand-mark">T</span>
+        TaskFlow
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-primary px-4" href="#contact">Get Started</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="badge text-bg-light border mb-3">Bootstrap 5 Mini Project by Pratik Shelar</span>
+            <h1 class="display-4 fw-bold mb-3">Manage daily tasks with a clean team dashboard.</h1>
+            <p class="lead text-secondary mb-4">
+              TaskFlow is a responsive landing page made with HTML, CSS and Bootstrap. It presents a simple productivity product with clear sections, clean spacing and mobile-friendly design.
+            </p>
+            <div class="d-flex flex-column flex-sm-row gap-3">
+              <a href="#features" class="btn btn-primary btn-lg">Explore Features</a>
+              <a href="#pricing" class="btn btn-outline-dark btn-lg">View Plans</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="dashboard-preview shadow-lg">
+              <div class="preview-header">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <div>
+                    <p class="text-secondary small mb-1">Today</p>
+                    <h2 class="h4 mb-0">Project Sprint</h2>
+                  </div>
+                  <span class="badge rounded-pill text-bg-success">On Track</span>
+                </div>
+                <div class="progress mb-4" role="progressbar" aria-label="Project progress" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 72%">72%</div>
+                </div>
+                <div class="row g-3">
+                  <div class="col-6">
+                    <div class="metric-box">
+                      <p>Tasks</p>
+                      <strong>24</strong>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="metric-box">
+                      <p>Members</p>
+                      <strong>08</strong>
+                    </div>
+                  </div>
+                </div>
+                <ul class="list-unstyled task-list mt-4 mb-0">
+                  <li><span class="task-dot done"></span>Landing page completed</li>
+                  <li><span class="task-dot"></span>Client feedback review</li>
+                  <li><span class="task-dot warning"></span>Final presentation</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <h2 class="fw-bold">98%</h2>
+            <p class="text-secondary mb-0">Responsive layout score</p>
+          </div>
+          <div class="col-md-4">
+            <h2 class="fw-bold">12+</h2>
+            <p class="text-secondary mb-0">Bootstrap components used</p>
+          </div>
+          <div class="col-md-4">
+            <h2 class="fw-bold">3</h2>
+            <p class="text-secondary mb-0">Core frontend technologies</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" id="features">
+      <div class="container">
+        <div class="text-center mx-auto section-title">
+          <span class="text-primary fw-semibold">Features</span>
+          <h2 class="fw-bold mt-2">Everything a Bootstrap mini project should demonstrate</h2>
+          <p class="text-secondary">This page uses practical UI sections that an examiner can quickly understand and review.</p>
+        </div>
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <div class="feature-icon">01</div>
+              <h3 class="h5">Responsive Navbar</h3>
+              <p class="text-secondary mb-0">A Bootstrap navigation bar with collapse support for mobile screens.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <div class="feature-icon">02</div>
+              <h3 class="h5">Modern Hero Section</h3>
+              <p class="text-secondary mb-0">Clear headline, call-to-action buttons and a custom dashboard preview.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <div class="feature-icon">03</div>
+              <h3 class="h5">Bootstrap Grid</h3>
+              <p class="text-secondary mb-0">Columns, cards, spacing utilities and responsive breakpoints are used throughout.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <div class="feature-icon">04</div>
+              <h3 class="h5">Custom CSS</h3>
+              <p class="text-secondary mb-0">The design is improved with custom colors, shadows, hover states and spacing.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <div class="feature-icon">05</div>
+              <h3 class="h5">Clean Sections</h3>
+              <p class="text-secondary mb-0">Stats, feature cards, pricing and contact form make the project feel complete.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="feature-card h-100">
+              <div class="feature-icon">06</div>
+              <h3 class="h5">Interview Ready</h3>
+              <p class="text-secondary mb-0">README explains the project, technologies, learning points and folder structure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white" id="pricing">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <span class="text-primary fw-semibold">Pricing</span>
+            <h2 class="fw-bold mt-2">Simple plan cards built with Bootstrap.</h2>
+            <p class="text-secondary">Pricing cards show spacing, badges, buttons and responsive layout in a realistic mini project section.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="price-card h-100">
+                  <p class="fw-semibold">Starter</p>
+                  <h3 class="fw-bold">Free</h3>
+                  <ul class="list-unstyled text-secondary">
+                    <li>Basic dashboard</li>
+                    <li>5 active projects</li>
+                    <li>Email support</li>
+                  </ul>
+                  <a href="#contact" class="btn btn-outline-primary w-100">Choose Plan</a>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="price-card featured h-100">
+                  <span class="badge text-bg-primary mb-3">Popular</span>
+                  <p class="fw-semibold">Professional</p>
+                  <h3 class="fw-bold">$12/mo</h3>
+                  <ul class="list-unstyled">
+                    <li>Unlimited projects</li>
+                    <li>Team analytics</li>
+                    <li>Priority support</li>
+                  </ul>
+                  <a href="#contact" class="btn btn-light w-100">Choose Plan</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" id="contact">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <span class="text-primary fw-semibold">Contact</span>
+            <h2 class="fw-bold mt-2">A neat contact form completes the page.</h2>
+            <p class="text-secondary">The form is static, but it demonstrates Bootstrap form controls, validation-friendly labels and button styling.</p>
+          </div>
+          <div class="col-lg-7">
+            <form class="contact-form shadow-sm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" placeholder="Your name" />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="name@example.com" />
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Write your message"></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary px-4">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 bg-dark text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0">TaskFlow Bootstrap Mini Project - Pratik Shelar</p>
+      <p class="mb-0 text-white-50">Built with HTML, CSS and Bootstrap 5</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
